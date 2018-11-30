@@ -5,7 +5,7 @@ Samsung Galaxy S9 and Galaxy S9+ users have already had the opportunity to get o
 This is great news specifically for owners of unlocked Samsung Galaxy Note 9 devices, which, as noted by XDA developers, will allow you to potentially get hands-on with this massive UI overhaul.
 
 Must see:
-[https://techshali.com/top-apps-samsung-galaxy-note-9/](Best Galaxy Note 9 Apps)
+(Best Galaxy Note 9 Apps)[https://techshali.com/top-apps-samsung-galaxy-note-9/]
 
 Although Samsung has not yet officially announced this beta program for the Galaxy Note 9, some users have already been able to sign up for the beta via the latest Samsung+ application.
 
